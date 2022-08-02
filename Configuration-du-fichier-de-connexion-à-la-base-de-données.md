@@ -7,8 +7,9 @@ Pour que le site se connecte à la base de données et fonctionne correctement, 
 - <HOST> = L'adresse qui héberge le serveur, le plus souvent c'est _localhost_
 )
 
+Fichier wp-content :
 
-`<?php
+<?php
 /**
  * La configuration de base de votre installation WordPress.
  *
@@ -106,4 +107,3 @@ if ( ! defined( 'ABSPATH' ) )
 
 /** Réglage des variables de WordPress et de ses fichiers inclus. */
 require_once( ABSPATH . 'wp-settings.php' );
-`
