@@ -1,10 +1,10 @@
 Pour que le site se connecte à la base de données et fonctionne correctement, il faut créer un fichier **wp-config.php** à la racine du site, puis y copier/coller le contenu suivant :
 
 (Ne pas oublier de remplacer les mots clefs suivants - chevrons compris :
-- <BDD_NAME> = Nom de la base de données
-- <USER> = Login pour se connecter à la BDD
-- <PASSWORD> = Le mot de passe associé à ce login
-- <HOST> = L'adresse qui héberge le serveur, le plus souvent c'est _localhost_
+- BDD_NAME = Nom de la base de données
+- USER = Login pour se connecter à la BDD
+- PASSWORD = Le mot de passe associé à ce login
+- HOST = L'adresse qui héberge le serveur, le plus souvent c'est _localhost_
 )
 
 Fichier wp-content :
@@ -33,16 +33,16 @@ Fichier wp-content :
 
 // ** Réglages MySQL - Votre hébergeur doit vous fournir ces informations. ** //
 /** Nom de la base de données de WordPress. */
-define( 'DB_NAME', '<BDD_NAME>' );
+define( 'DB_NAME', 'BDD_NAME' );
 
 /** Utilisateur de la base de données MySQL. */
-define( 'DB_USER', '<USER>' );
+define( 'DB_USER', 'USER' );
 
 /** Mot de passe de la base de données MySQL. */
-define( 'DB_PASSWORD', '<PASSWORD>' );
+define( 'DB_PASSWORD', 'PASSWORD' );
 
 /** Adresse de l’hébergement MySQL. */
-define( 'DB_HOST', '<HOST>' );
+define( 'DB_HOST', 'HOST' );
 
 /** Jeu de caractères à utiliser par la base de données lors de la création des tables. */
 define( 'DB_CHARSET', 'utf8mb4' );
